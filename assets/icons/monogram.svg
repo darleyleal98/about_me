@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 135 82" fill="none" role="img" aria-hidden="true">
+  <title>DL.</title>
+  <defs>
+    <clipPath id="dl-bounds">
+      <rect width="135" height="82"/>
+    </clipPath>
+    <mask id="dl-counter" maskUnits="userSpaceOnUse">
+      <rect width="135" height="82" fill="#fff"/>
+      <circle cx="18" cy="40" r="30" fill="#000"/>
+      <rect x="0" y="0" width="13.5" height="80" fill="#fff"/>
+    </mask>
+  </defs>
+  <g fill="#3C3028" clip-path="url(#dl-bounds)">
+    <g mask="url(#dl-counter)">
+      <circle cx="21" cy="40" r="40"/>
+      <rect x="0" y="0" width="13.5" height="80"/>
+    </g>
+    <path d="M76 0h12v69h23V80H76V0z"/>
+  </g>
+  <circle cx="127.5" cy="73.2" r="6.6" fill="#B58C65"/>
+</svg>
