@@ -10,7 +10,7 @@ O site não usa instalador, banco nem build. Um servidor local basta.
 2. Entre na pasta do projeto:
 
 ```bash
-cd /Users/user/Projects/portfolio
+~ about_me
 ```
 
 3. Confira se o Python 3 está disponível:
@@ -22,7 +22,7 @@ python3 --version
 4. Suba o servidor na porta 8080:
 
 ```bash
-python3 -m http.server 8080
+py -m http.server 8080
 ```
 
 5. Abra no navegador: [http://localhost:8080](http://localhost:8080).
