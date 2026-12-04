@@ -59,7 +59,7 @@ Contato:
 
 - darleyleal2103@outlook.com
 - https://www.linkedin.com/in/darleyleal
-- https://github.com/dar
+- https://github.com/darleyleal98
 
 Repositórios dos projetos pessoais:
 
