@@ -1,3 +1,4 @@
 .DS_Store
+node_modules
 mark-compare.png
 mark-overlay.png

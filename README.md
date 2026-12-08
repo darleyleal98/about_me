@@ -1,10 +1,10 @@
 # Darley Leal
 
-Portfólio de uma página, em HTML, CSS e JavaScript, pronto para o GitHub Pages. A identidade visual segue o manual da marca DL., versão 1.0, de novembro de 2026. Os textos usam só o que foi informado.
+Portfólio de uma página, em HTML, CSS e TypeScript, pronto para o GitHub Pages. A identidade visual segue o manual da marca DL., versão 1.0, de novembro de 2026. Os textos usam só o que foi informado.
 
 ## Como iniciar
 
-O site não usa instalador, banco nem build. Um servidor local basta.
+A página é estática. Não há banco. O script é TypeScript e o navegador carrega o JavaScript compilado em `assets/js/main.js`. Para ver o site, um servidor local basta.
 
 1. Abra o Terminal.
 2. Entre na pasta do projeto:
@@ -34,16 +34,16 @@ Abra pelo endereço acima. O arquivo `index.html` solto, em `file://`, não é o
 
 ## O que a página tem
 
-Uma página, com menu para as seções. No celular o menu abre e fecha pelo botão Menu. No desktop os links ficam na barra.
+Uma página, com menu para as seções. No celular o menu abre e fecha pelo ícone à esquerda do monograma. No desktop os links ficam centralizados, abaixo da assinatura.
 
 | Seção | Conteúdo |
 | --- | --- |
-| Sobre | Abas Profissional e Pessoal, retrato e os botões Conheça meus projetos e Baixar currículo |
-| Experiência | Engenheiro de Software, Assistente de Governança de TI e Estagiário em Processos e Projetos de TI |
-| Projetos | Sete aplicações, cada uma com descrição e tecnologias |
+| Sobre | Abas Profissional e Pessoal, retrato e o botão Conheça meus projetos |
+| Experiência | Três vínculos em cards de um carrossel |
+| Projetos | Sete aplicações em cards de um carrossel, cada uma com descrição e tecnologias |
 | Habilidades | Mobile, arquitetura, bibliotecas, web, ferramentas, gestão e idiomas |
 | Formação | Bacharelado em Engenharia de Software, UNINTER, e pós-graduação em Inteligência Artificial e Machine Learning, UNICESUMAR |
-| Contato | E-mail, LinkedIn e GitHub |
+| Contato | E-mail, LinkedIn e GitHub em botões de ícone, abaixo do texto, e a cidade com ícone de local, centralizada |
 
 Projetos, na ordem da página:
 
@@ -67,8 +67,6 @@ Repositórios dos projetos pessoais:
 - https://github.com/darleyleal98/keep-memo-app
 - https://github.com/darleyleal98/e-waste-manager
 
-O currículo público é `documents/curriculo.pdf`. O botão Baixar currículo aponta para ele.
-
 ## Identidade
 
 O site é a aplicação institucional da marca: papelaria, site e redes, sem descritor de linha.
@@ -76,38 +74,45 @@ O site é a aplicação institucional da marca: papelaria, site e redes, sem des
 | Token | Hex | Uso |
 | --- | --- | --- |
 | Ivory | `#F3EBDD` | Fundo |
-| Sand | `#D9C6AB` | Botão secundário |
+| Sand | `#D9C6AB` | Filete horizontal |
 | Espresso | `#3C3028` | Texto e monograma |
 | Walnut | `#795B43` | Nome da assinatura e textos de apoio |
-| Camel | `#B58C65` | Só o ponto do DL. e o filete |
+| Camel | `#B58C65` | Ponto do DL., pontos do título e o filete |
 
 Camel não entra em texto, botão ou fundo. Sobre Sand, o ponto não pode ser Camel.
 
-A Futura PT ainda não está licenciada para a web. O texto usa Jost, a alternativa digital prevista no manual, sob a licença SIL Open Font License (`assets/fonts/OFL.txt`). A Jost não desenha o monograma. O `DL.` em `assets/icons/monogram.svg` é um desenho geométrico próprio, nas proporções do manual, até existir o vetor oficial.
+A Futura PT ainda não está licenciada para a web. O texto usa Jost, a alternativa digital prevista no manual, sob a licença SIL Open Font License (`assets/fonts/OFL.txt`). A Jost não desenha o monograma. O `DL.` do cabeçalho e do rodapé segue o manual: Futura Medium redesenhada, espacejamento −10, letras espresso e ponto camel, em `assets/icons/monogram.svg`. `monogram-1c.svg` repete o desenho com o ponto em espresso. A assinatura horizontal usa nome com altura de 0,28 H, filete de 0,85 H e espaços de 0,6 H.
 
 Caixa alta leva espacejamento de pelo menos `0.2em`. O nome da assinatura usa `0.42em`. Não reduza o espacejamento para caber: reduza o corpo.
 
-Há um filete por peça: a linha vertical Camel da assinatura horizontal, no cabeçalho. O monograma aparece uma vez, no topo. A capa traz o retrato em `assets/images/retrato.jpg`.
+O filete Camel curto fica sob o título de abertura. O filete vertical da assinatura entra no cabeçalho a partir de 720 px. O filete Sand limita o card do título e os cards do carrossel. O monograma grande fica no topo; o pequeno, à esquerda do ano. A capa traz o retrato em `assets/images/retrato.jpg`. O botão principal é espresso. O secundário é contorno, sem preenchimento.
 
 ## Editar
 
 Os caminhos são relativos, para funcionar na raiz do domínio e em `https://usuario.github.io/repositorio/`.
 
-O conteúdo vive em `index.html`. O visual está em `assets/css/style.css` e `assets/css/responsive.css`. O menu, o ano do rodapé e o destaque da seção atual estão em `assets/js/main.js`.
+O conteúdo vive em `index.html`. O visual está em `assets/css/style.css` e `assets/css/responsive.css`. O menu, o ano do rodapé, o destaque da seção atual, a entrada das seções e os carrosséis estão em `src/main.ts`.
 
-Depois de mudar o CSS, aumente o número em `assets/css/style.css?v=` no `index.html`. Assim o navegador busca o arquivo novo.
+Depois de mudar o CSS, aumente o número em `assets/css/style.css?v=` no `index.html`. Depois de mudar o script, compile e aumente o número em `assets/js/main.js?v=`. Assim o navegador busca o arquivo novo.
+
+Para compilar o script, com Node instalado, na pasta do projeto:
+
+```bash
+npm install
+npm run build
+```
+
+`npm run build` executa `tsc`, lê `src/main.ts` e grava `assets/js/main.js`. O `tsconfig.json` usa `strict`, alvo ES2020 e não gera módulos: o arquivo continua um script clássico, o mesmo que o `index.html` inclui.
 
 Para outro projeto, duplique um `<article class="project">` e preencha nome, descrição e tecnologias. Quando houver repositório público, use o mesmo botão dos projetos pessoais:
 
 ```html
 <div class="actions">
-  <a class="action action-sand" href="https://github.com/USUARIO/REPOSITORIO" rel="noopener noreferrer">Repositório</a>
+  <a class="action action-ghost" href="https://github.com/USUARIO/REPOSITORIO" rel="noopener noreferrer">Repositório</a>
 </div>
 ```
 
 Para outro vínculo em Experiência, duplique o `<article>`. Não crie empresa, cargo, data ou resultado que você não possa assinar.
-
-Ao trocar o currículo, substitua `documents/curriculo.pdf` e mantenha esse nome.
 
 `assets/images/og.png` é a imagem de pré-visualização. Quando o endereço público existir, troque os `og:image` e `twitter:image` por uma URL absoluta, por exemplo `https://usuario.github.io/repositorio/assets/images/og.png`.
 
@@ -141,12 +146,15 @@ O arquivo `.nojekyll` impede o GitHub de ignorar pastas no processamento do Jeky
 - Menu no celular: abrir, fechar, Esc e ir a uma seção.
 - Teclado: Tab percorre links e botões com contorno visível.
 - Sem rolagem horizontal.
-- Camel só no ponto e no filete.
+- Camel só no ponto do DL., nos pontos do título, no filete e no foco.
 
 ## Arquivos
 
 ```
 index.html
+package.json
+tsconfig.json
+src/main.ts
 assets/css/style.css
 assets/css/responsive.css
 assets/js/main.js
