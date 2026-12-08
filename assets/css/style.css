@@ -577,7 +577,13 @@ html:not(.js) .reel-card + .reel-card { margin-top: 1.5rem; }
   stroke-linejoin: round;
 }
 
-.site-footer { padding: 2.5rem 0 2.25rem; }
+.site-footer { padding: 3.25rem 0 2.25rem; }
+
+.footer-rule {
+  border: 0;
+  border-top: 1px solid var(--sand);
+  margin: 0 0 2.75rem;
+}
 
 .footer-base {
   display: flex;

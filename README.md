@@ -85,7 +85,7 @@ A Futura PT ainda não está licenciada para a web. O texto usa Jost, a alternat
 
 Caixa alta leva espacejamento de pelo menos `0.2em`. O nome da assinatura usa `0.42em`. Não reduza o espacejamento para caber: reduza o corpo.
 
-O filete Camel curto fica sob o título de abertura. O filete vertical da assinatura entra no cabeçalho a partir de 720 px. O filete Sand limita o card do título e os cards do carrossel. O monograma grande fica no topo; o pequeno, à esquerda do ano. A capa traz o retrato em `assets/images/retrato.jpg`. O botão principal é espresso. O secundário é contorno, sem preenchimento.
+O filete Camel curto fica sob o título de abertura. O filete vertical da assinatura entra no cabeçalho a partir de 720 px. O filete Sand limita o card do título e os cards do carrossel, e separa a base do rodapé. O monograma grande fica no topo; o pequeno, à esquerda do ano. A capa traz o retrato em `assets/images/retrato.jpg`. O botão principal é espresso. O secundário é contorno, sem preenchimento.
 
 ## Editar
 
